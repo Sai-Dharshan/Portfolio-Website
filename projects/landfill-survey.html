@@ -66,10 +66,9 @@
       </dl>
     </div>
   </div>
-  <!-- Placeholder image: swap the src for the real file and update the alt text. -->
   <figure class="pd-figure pd-hero-fig sd-reveal">
-    <img src="../assets/img/projects/landfill/hero.webp" alt="Concept render of a mapping drone surveying a large legacy dumpsite at the edge of a city" width="2100" height="1180">
-    <figcaption>Concept render, not a photograph.</figcaption>
+    <img src="../assets/img/projects/landfill/drone-build.webp" alt="The prototype quadcopter on a white floor: an F450 frame with red and white arms, a Pixhawk 4 flight controller with status lights on, a GPS mast and a FlySky receiver on one arm" width="1920" height="1080">
+    <figcaption>The prototype survey drone: an F450 quadcopter frame flown by a Pixhawk 4.</figcaption>
   </figure>
 </header>
 
@@ -200,8 +199,8 @@
     </div>
     <div class="sd-reveal">
       <figure class="pd-figure">
-        <img src="../assets/img/projects/landfill/hardware.webp" alt="Concept render of the survey drone with RGB and thermal camera payload and onboard computer" width="1600" height="900" loading="lazy">
-        <figcaption>Survey drone and payload (concept render).</figcaption>
+        <img src="../assets/img/projects/landfill/drone-components.webp" alt="The prototype quadcopter with three components labelled: the F450 quadcopter frame, the Pixhawk 4 flight controller, and the FlySky radio receiver mounted on one arm" width="1920" height="1080" loading="lazy">
+        <figcaption>The prototype airframe: F450 frame, Pixhawk 4 flight controller and FlySky radio receiver, shown without the camera payload.</figcaption>
       </figure>
       <h3 class="pd-sub">Flight plan, every survey</h3>
       <ul class="sd-dots sd-dots--one">
@@ -213,10 +212,40 @@
   </div>
 </section>
 
+<!-- FIELD DATA -->
+<section class="wrap sec" aria-labelledby="field-h">
+  <div class="sec-head sd-reveal">
+    <p class="sd-eyebrow">05 · Real survey data</p>
+    <div class="sd-head"><h2 id="field-h" class="sd-split"><span class="s">Field </span><span class="o">data</span></h2></div>
+  </div>
+  <div class="pd-prose sd-reveal" style="margin-bottom:28px">
+    <p>Before any flight over Kodungaiyur, the volume pipeline runs on real drone imagery of a waste site near Gdańsk, Poland. The photos are stitched into an orthomosaic and a surface model, the site boundary is drawn on top, and the volume is measured inside it.</p>
+  </div>
+  <div class="pd-cols pd-pair sd-reveal">
+    <figure class="pd-figure">
+      <img src="../assets/img/projects/landfill/orthomosaic.webp" alt="Drone orthomosaic of a long rectangular waste site in winter, surrounded by bare trees and a ploughed field, with the survey boundary drawn in red around the working area and its haul roads" width="900" height="1353" loading="lazy">
+      <figcaption>Orthomosaic from the drone photos, with the survey boundary in red.</figcaption>
+    </figure>
+    <figure class="pd-figure">
+      <img src="../assets/img/projects/landfill/volume-map.png" alt="Height map of the same site inside the boundary, coloured from 0 m (dark purple) to about 6 m (yellow) above the base surface; the tallest material sits in the middle of the northern half" width="450" height="823" loading="lazy">
+      <figcaption>Height of the material above the base surface, inside the same boundary.</figcaption>
+    </figure>
+  </div>
+  <div class="pd-cols" style="margin-top:40px">
+    <div class="pd-stats sd-reveal" style="grid-template-columns:1fr">
+      <div class="pd-stat pd-stat--hot"><span class="v">181,911 m³</span><span class="l">of material above the base surface, inside the boundary</span></div>
+    </div>
+    <div class="pd-prose sd-reveal">
+      <p><b>How the base is set.</b> Ground heights are sampled along a ring 2 m outside the boundary and joined into a triangulated (TIN) surface under the site. Everything above that surface counts as material, cell by cell.</p>
+      <p><b>What it doesn’t show yet.</b> This is a single survey, so it gives stockpile volume, not removal. The error range comes from the DEM-of-difference between two surveys, which is the next step (Module 01 below).</p>
+    </div>
+  </div>
+</section>
+
 <!-- MODULES -->
 <section class="wrap sec" aria-labelledby="modules-h">
   <div class="sec-head sd-reveal">
-    <p class="sd-eyebrow">05 · How it works</p>
+    <p class="sd-eyebrow">06 · How it works</p>
     <div class="sd-head"><h2 id="modules-h" class="sd-split"><span class="s">Mod</span><span class="o">ules</span></h2></div>
   </div>
 
@@ -301,7 +330,7 @@
     <div class="sd-panel sd-on-crimson">
       <div class="panel-head">
         <div>
-          <p class="sd-eyebrow">06 · Deliverable per flight</p>
+          <p class="sd-eyebrow">07 · Deliverable per flight</p>
           <h2 id="output-h" class="sd-split sd-split--cream"><span class="s">Survey </span><span class="o">report</span></h2>
         </div>
       </div>
@@ -320,7 +349,7 @@
 <!-- ROADMAP -->
 <section class="wrap sec" aria-labelledby="roadmap-h">
   <div class="sec-head sd-reveal">
-    <p class="sd-eyebrow">07 · Validation plan</p>
+    <p class="sd-eyebrow">08 · Validation plan</p>
     <div class="sd-head"><h2 id="roadmap-h" class="sd-split"><span class="s">Road</span><span class="o">map</span></h2></div>
   </div>
   <div class="pd-cols">
@@ -352,7 +381,7 @@
 <!-- PRIOR ART -->
 <section class="wrap sec" aria-labelledby="prior-h">
   <div class="sec-head sd-reveal">
-    <p class="sd-eyebrow">08 · What already exists</p>
+    <p class="sd-eyebrow">09 · What already exists</p>
     <div class="sd-head"><h2 id="prior-h" class="sd-split"><span class="s">Prior </span><span class="o">art</span></h2></div>
   </div>
   <div class="pd-cards sd-reveal">
@@ -367,7 +396,7 @@
 <!-- CONSTRAINTS + RISKS -->
 <section class="wrap sec" aria-labelledby="risks-h">
   <div class="sec-head sd-reveal">
-    <p class="sd-eyebrow">09 · Constraints &amp; risks</p>
+    <p class="sd-eyebrow">10 · Constraints &amp; risks</p>
     <div class="sd-head"><h2 id="risks-h" class="sd-split"><span class="s">Ri</span><span class="o">sks</span></h2></div>
   </div>
   <div class="pd-cards sd-reveal" style="margin-bottom:32px">
@@ -393,7 +422,7 @@
 <!-- SOURCES -->
 <section class="wrap sec" aria-labelledby="sources-h">
   <div class="sec-head sd-reveal">
-    <p class="sd-eyebrow">10 · References</p>
+    <p class="sd-eyebrow">11 · References</p>
     <div class="sd-head"><h2 id="sources-h" class="sd-split"><span class="s">Sour</span><span class="o">ces</span></h2></div>
   </div>
   <ol class="pd-sources sd-reveal">

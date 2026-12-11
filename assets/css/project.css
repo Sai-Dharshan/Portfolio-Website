@@ -58,6 +58,8 @@
 /* two-column blocks */
 .pd-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .pd-cols > div { display: flex; flex-direction: column; gap: 16px; }
+/* two figures side by side at equal height: columns follow the images' aspect ratios */
+.pd-pair { grid-template-columns: 665fr 547fr; align-items: start; }
 
 /* cards (questions, sensors) */
 .pd-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -117,7 +119,7 @@
 .pd-next .sd-project__title { margin-top: 10px; }
 
 @media (max-width: 960px) {
-  .pd-hero, .pd-cols, .pd-module { grid-template-columns: 1fr; }
+  .pd-hero, .pd-cols, .pd-pair, .pd-module { grid-template-columns: 1fr; }
   .pd-hero { gap: 32px; }
   .pd-module { gap: 24px; }
   .pd-module--flip > div:first-child { order: 0; }
